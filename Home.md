@@ -1,6 +1,6 @@
 #### Introduction ####
 
-Dart Force is a Realtime web framework. We will make it easy for you to create realtime applications with it, like a chat, interactive dashboard, multiplayer games, ...
+Dart Force is a Realtime web framework for [Dart](http://www.dartlang.org). We will make it easy for you to create realtime applications with it, like a chat, interactive dashboard, multiplayer games, ...
 
 #### How does it work? ####
 
@@ -51,3 +51,23 @@ var data = {"todo": input.value};
 fc.send("add", data);
 ```
 
+#### Quick starter guide ####
+
+* [[Home]]
+
+* Quick Start Guide
+    * [[Installation]]
+    * [[Feature tour]]
+    * [[Development trick]]
+
+* Reference
+    * [[Client side]]
+    * [[Server side]]
+    * [[Profile management]]
+    * [[Annotations]]
+    * [[ForceMVC: Serverside routing]]
+    * [[Authentication]]
+    * [[Google AppEngine]]
+
+* Experimental
+    * [[Clientside DB API]]
