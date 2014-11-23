@@ -1,4 +1,4 @@
-Profile info & client to client communication
+#### Profile info & client to client communication ####
 
 Adding profile data on a connection, this will make it easy to send a message to a certain profile group or sending messages to an individual, without knowing his websocket id.
 
