@@ -45,9 +45,7 @@ void main() {
 You can also send messages:
 ```dart
 InputElement input = querySelector("#input");
-  
 var data = {"todo": input.value};
-  
 fc.send("add", data);
 ```
 
