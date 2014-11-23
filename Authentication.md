@@ -1,5 +1,3 @@
-##### Authentication #####
-
 You can now add the annotation @Authentication to a receiver class.
 
 You can also do the following.
