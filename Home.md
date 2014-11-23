@@ -6,6 +6,7 @@ Dart Force is a Realtime web framework. It will make it easy to create realtime 
 
 First of all you need a server to handle incoming messages and dispatch or handle this messages correctly.
 
+```dart
     ForceServer fs = new ForceServer();
     
     fs.server.use("/", (req, model) => "dartforcetodo");
@@ -14,3 +15,4 @@ First of all you need a server to handle incoming messages and dispatch or handl
           fs.send("update", vme.json);
       });
     });
+```
