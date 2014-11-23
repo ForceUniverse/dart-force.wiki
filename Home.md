@@ -57,7 +57,7 @@ fc.send("add", data);
 
 * Quick Start Guide
     * [[Installation]]
-    * [[Feature tour]]
+    * [[Walkthrough]]
     * [[Development trick]]
 
 * Reference
