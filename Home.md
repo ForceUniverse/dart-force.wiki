@@ -56,7 +56,7 @@ fc.send("add", data);
 * [[Home]]
 
 * Quick Start Guide
-    * [[Installation]]
+    * [[Getting started]]
     * [[Walkthrough]]
     * [[Development trick]]
 
