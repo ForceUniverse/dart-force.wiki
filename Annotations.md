@@ -9,3 +9,20 @@ You can register this class with the register method of a ForceServer object.
 	forceServer.register(new GameReceiver());
 ```	
 You can also annotate a class with the @Receivable annotation, so the system can pick up this class and automatically register these classes.
+
+In the @Receivable classes you can also use:
+
+@NewConnection : when a new socket connection is established
+```dart
+	@NewConnection
+	void connection(socketId, Socket socket) {
+		print("new connection created for $socketId");
+	}
+```
+@ClosedConnection : when a socket connection is been closed
+```dart
+	@ClosedConnection
+	void closedConnection(socketId, Socket socket) {
+		print("connection closed for $socketId");
+	}
+```
