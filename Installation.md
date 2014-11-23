@@ -32,4 +32,4 @@ To run the server, create a launch configuration in Dart Editor, or use the dart
      $ dart bin/server.dart
      INFO: 2014-11-22 21:52:08.598: Web server is running on 'http://localhost:8080/'
  
-Now head over to http://127.0.0.1:8080/, and you should see your index page.
+Go visit http://127.0.0.1:8080/ in your browser, and you should see your index page.
