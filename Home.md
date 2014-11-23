@@ -51,6 +51,8 @@ var data = {"todo": input.value};
 fc.send("add", data);
 ```
 
+It is a little bit inspired by (socket.io)[http://socket.io].
+
 #### Quick starter guide ####
 
 * [[Home]]
