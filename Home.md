@@ -25,16 +25,29 @@ main() {
 ```
 
 ##### Clientside #####
+
+The client can listen to messages:
+
 ```dart
-ForceServer fs = new ForceServer();
-
-main() {
-  fs.server.use("/", (req, model) => "dartforcetodo");
-
-  fs.start().then((_) {
-    fs.on("add", (vme, sender) {
-      fs.send("update", vme.json);
+ForceClient fc;
+void main() {
+  fc = new ForceClient();
+  fc.connect();
+  
+  fc.onConnected.listen((e) {
+    fc.on("update", (fme, sender) {
+      querySelector("#list").appendHtml("<div>${fme.json["todo"]}</div>");
     });
   });
 }
 ```
+
+You can also send messages:
+```dart
+InputElement input = querySelector("#input");
+  
+var data = {"todo": input.value};
+  
+fc.send("add", data);
+```
+
