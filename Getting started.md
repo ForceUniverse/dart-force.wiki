@@ -1,6 +1,10 @@
 Dart Force is available as a package at [pub](http://pub.dartlang.org). So, all you have to do is add it as a dependency to your app.
 
-Create a new Dart project.
+### Step one ###
+
+Create a new Dart project, manually, with stagehand or with the dart editor.
+
+### Step two ###
 
 Add Force as a dependency in pubspec.yaml file:
 
@@ -8,7 +12,10 @@ Add Force as a dependency in pubspec.yaml file:
     dependencies:
        force: any
 
-Run pub get to update dependencies
+Run 'pub get' to update dependencies
+
+### Step three ###
+
 Create a bin directory
 Create a server.dart file under the bin directory
 
@@ -24,8 +31,12 @@ main() {
 }
 ```
 
+### Step 4 ###
+
 Now in the web folder you need to create a index.html page. This page will be served when you go to "/". 
 Dart Force uses the mustache template engine {{}}, so when you plan to use angular or polymer, you need to change the [[delimiter]].
+
+### Final Step ###
 
 To run the server, create a launch configuration in Dart Editor, or use the dart command:
 
