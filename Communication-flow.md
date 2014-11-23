@@ -15,3 +15,9 @@ Send a simple message to the a specific client id
 You can also send a message to some profiles
 
     f.sendToProfile('name', name, 'private', message);
+
+When you are listening to messages you can easily reply to the sender.
+
+    fs.on("add", (vme, sender) {
+          sender.reply("update", "ok");
+    });
