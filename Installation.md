@@ -1,6 +1,7 @@
 Dart Force is available as a package at [pub](http://pub.dartlang.org). So, all you have to do is add it as a dependency to your app.
 
 Create a new Dart project
+
 Add Force as a dependency in pubspec.yaml file:
 
     name: my_app
