@@ -61,13 +61,13 @@ It is a little bit inspired by [socket.io](http://socket.io) for the communicati
     * [[Development trick]]
 
 * Reference
-    * [[Client side]]
-    * [[Server side]]
+    * [[Communication flow]]
     * [[Profile management]]
     * [[Annotations]]
     * [[ForceMVC: Serverside routing]]
     * [[Authentication]]
     * [[Google AppEngine]]
+    * [[Connectors]]
 
 * Experimental
     * [[Clientside DB API]]
