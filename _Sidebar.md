@@ -16,3 +16,5 @@
 
 * Experimental
     * [[Clientside DB API]]
+
+* [[Example projects]]
