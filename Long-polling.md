@@ -1,4 +1,4 @@
-You can easily use long polling as follow! This is handy when your server is not been able to activate websockets. On heroku
+You can easily use long polling as follow! This is handy when your server is not been able to activate websockets.
 
 ```dart
 forceClient = new ForceClient(usePolling: true, heartbeat: 200);
