@@ -61,6 +61,7 @@ It is a little bit inspired by [socket.io](http://socket.io) for the communicati
     * [[Development trick]]
 
 * Reference
+    * [[Long polling]]
     * [[Communication flow]]
     * [[Profile management]]
     * [[Annotations]]
