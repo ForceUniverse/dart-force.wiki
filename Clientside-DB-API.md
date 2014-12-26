@@ -72,3 +72,4 @@ fs.publish("hunters", cargo, validate: (CargoPackage fcp, Sender sender) {
       });
 ```
 
+More info about [validation]!
