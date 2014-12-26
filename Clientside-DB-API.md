@@ -59,7 +59,7 @@ forceServer.publish("hunters", cargo);
 
 You can easily control and validate the data that is coming in as follow.
 ```dart
-fs.publish("hunters", cargo, validate: (CargoPackage fcp, Sender sender) {
+forceServer.publish("hunters", cargo, validate: (CargoPackage fcp, Sender sender) {
         if (fcp.json!=null) {
           // Check if the url is a url ...
           Hunt hunt = new Hunt.fromJson(fcp.json);
