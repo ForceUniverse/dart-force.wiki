@@ -24,7 +24,9 @@ See below an example of an angular template.
 
 ```html
 <div class="pure-g" ng-repeat="hunt in hunts">
-     <a class="title" target="_blank" href="{{hunt.value.url}}">{{hunt.value.name}}</a> 
+     <a class="title" target="_blank" href="{{hunt.value.url}}">
+          {{hunt.value.name}}
+     </a> 
 </div>
 ```
 
