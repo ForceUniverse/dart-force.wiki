@@ -13,7 +13,7 @@ HuntController() {
     forceClient.connect();
         
     forceClient.onConnected.listen((ConnectEvent ce) {
-        hunts = forceClient.subscribing("hunters", new Cargo(MODE: CargoMode.LOCAL));
+        hunts = forceClient.register("hunters", new Cargo(MODE: CargoMode.LOCAL));
     });
 }
 ```
