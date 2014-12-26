@@ -1,5 +1,7 @@
 With the clientside DB API you can manage collections of data from the client.
 
+You can already take a look at this [project](https://github.com/ForceExample/aproducthuntdart) and give us feedback. 
+
 ### clientside
 
 On the client you need to subscribe yourself to a collection.
@@ -70,4 +72,3 @@ fs.publish("hunters", cargo, validate: (CargoPackage fcp, Sender sender) {
       });
 ```
 
-You can already take a look at this [project](https://github.com/jorishermans/aproducthuntdart) and give us feedback. 
