@@ -1,6 +1,6 @@
 With the clientside DB API you can manage collections of data from the client.
 
-### client
+### clientside
 
 On the client you need to subscribe yourself to a collection.
 
@@ -44,5 +44,30 @@ You can also remove an item from the ViewCollection object.
 hunts.remove(key);
 ```
 
+### serverside
+
+On the server you can control what data is coming in and what you are able to see.
+First of all you need to publish your collections on the server.
+
+```dart
+Cargo cargo = new Cargo(MODE: CargoMode.MONGODB, conf: {"address": "mongodb://127.0.0.1/test" });
+  
+forceServer.publish("hunters", cargo);
+```
+
+You can easily control and validate the data that is coming in as follow.
+```dart
+fs.publish("hunters", cargo, validate: (CargoPackage fcp, Sender sender) {
+        if (fcp.json!=null) {
+          // Check if the url is a url ...
+          Hunt hunt = new Hunt.fromJson(fcp.json);
+          if (!hunt.url.startsWith("http")) {
+            fcp.cancel();
+            
+            sender.reply("notify", "url not correct!");
+          }
+        }
+      });
+```
 
 You can already take a look at this [project](https://github.com/jorishermans/aproducthuntdart) and give us feedback. 
