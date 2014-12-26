@@ -1,6 +1,6 @@
 With the clientside DB API you can manage collections of data from the client.
 
-You can already take a look at this [project](https://github.com/ForceExample/aproducthuntdart) and give us feedback. 
+You can already take a look at this [project](https://github.com/ForceExamples/aproducthuntdart) and give us feedback. 
 
 ### clientside
 
