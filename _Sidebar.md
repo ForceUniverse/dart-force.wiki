@@ -14,7 +14,7 @@
     * [[Google AppEngine]]
     * [[Connectors]]
 
-* Experimental
+* New
     * [[Clientside DB API]]
 
 * [[Example projects]]
