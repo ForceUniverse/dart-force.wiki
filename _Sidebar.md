@@ -17,4 +17,8 @@
 * New
     * [[Clientside DB API]]
 
+* Integrations
+    * [[Shelf]]
+    * [[Polymer]]
+
 * [[Example projects]]
