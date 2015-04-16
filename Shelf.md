@@ -30,5 +30,5 @@ The only thing you then need todo is starting the shelf server.
     });
 ```
 
-We made a working integration (project)[https://github.com/ForceExamples/force_shelf_example] for you.
+We made a working integration [project](https://github.com/ForceExamples/force_shelf_example) for you.
 
