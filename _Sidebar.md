@@ -13,6 +13,7 @@
     * [[Authentication]]
     * [[Google AppEngine]]
     * [[Connectors]]
+    * [[Custom protocols]]
 
 * New / Experimental
     * [[Clientside DB API]]
