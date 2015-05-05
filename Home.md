@@ -69,6 +69,7 @@ It is a little bit inspired by [socket.io](http://socket.io) for the communicati
     * [[Authentication]]
     * [[Google AppEngine]]
     * [[Connectors]]
+    * [[Custom protocols]]
 
 * Experimental
     * [[Clientside DB API]]
