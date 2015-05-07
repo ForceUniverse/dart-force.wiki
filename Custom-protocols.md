@@ -1,2 +1,55 @@
 Write your own websocket protocol on top of Force.
 
+It is possible to write your own protocol on top of Force.
+
+First of all you need to define a package class. It represents your data package that represents the protocol that is been send through the wire of the websocket.
+
+```dart
+class PingPongPackage extends Package {
+
+}
+```
+
+Then we need to define the protocol that has a generic type of the package class.
+
+```dart
+class PingPongProtocol extends Protocol<PingPongPackage> {
+  
+  ProtocolDispatch<PingPongPackage> dispatcher;
+  PingPongProtocol(this.dispatcher);
+  
+  bool shouldDispatch(data) {
+      // Test what is typical for this protocol
+      return data.contains("PING") || data.contains("PONG");
+  }
+  
+  PingPongPackage onConvert(data, {wsId: "-"}) {
+    return new PingPongPackage.fromJson(JSON.decode(data), wsId: wsId);
+  }
+ 
+}
+```
+
+In this class you have a method that looks at the data and returns a boolean when it is this protocol.
+Then you need a onConvert method so we can convert the Package from JSON to the Package data.
+
+And last but not least you need to define your dispatcher logic to anticipate when you get a certain package.
+
+```dart
+class PingPongDispatcher extends ProtocolDispatch<PingPongPackage> {
+  
+  PingPongDispatcher();
+  
+  StreamController<String> _controller = new StreamController<String>();
+  
+  void dispatch(PingPongPackage ppp) {
+    if (ppp.state == PingPongPackage.PING) {
+      sendable.sendPackage(new PingPongPackage(PingPongPackage.PONG));
+    }
+    _controller.add(ppp.state);
+  }
+  
+  Stream get state => _controller.stream;
+ 
+}
+```
