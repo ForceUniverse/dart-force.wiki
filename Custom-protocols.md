@@ -53,3 +53,5 @@ class PingPongDispatcher extends ProtocolDispatch<PingPongPackage> {
  
 }
 ```
+
+You need to override dispatch to handle the data package and anticipate on it. You have always access at the sendable object.
