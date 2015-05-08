@@ -1,12 +1,10 @@
-Write your own websocket protocol on top of Force.
-
-It is possible to write your own protocol on top of Force.
+Write your own custom protocol on top of Force.
 
 First of all you need to define a package class. It represents your data package that represents the protocol that is been send through the wire of the websocket.
 
 ```dart
 class PingPongPackage extends Package {
-
+      ...
 }
 ```
 
